@@ -1,0 +1,38 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #fffaf5;
+    color: #6c757d;
+}
+
+.bg-pink {
+    background-color: #f7c6d9;
+}
+
+.text-rose {
+    color: #8b3a62;
+}
+
+.section-card {
+    background-color: #fff2cc;
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.btn-pink {
+    background-color: #f7c6d9;
+    color: #8b3a62;
+    border: none;
+}
+
+.btn-pink:hover {
+    background-color: #f3b7ce;
+    color: #8b3a62;
+}
+
+.result-box, .gwa-box {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 1rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
